@@ -1,0 +1,1108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sakina Spa — Massage &amp; Body Care in Riyadh | سكينة سبا — تدليك وعناية بالجسم في الرياض</title>
+<meta name="description" content="Sakina Spa offers professional massage and body care in Riyadh, in-studio or at your home. Book instantly on WhatsApp. سكينة سبا يقدّم تدليكاً احترافياً وعناية بالجسم في الرياض، داخل الاستوديو أو في منزلكم.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect width='200' height='200' rx='40' fill='%23FBF7EC'/%3E%3Cg fill='none' stroke='%232F3B26' stroke-width='9' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M122,38 A56,56 0 1 0 150,112 A44,44 0 0 1 122,38 Z'/%3E%3Cpath d='M100,150 C118,140 132,158 150,150'/%3E%3C/g%3E%3Ccircle cx='98' cy='92' r='13' fill='%232F3B26'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,300;0,400;0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Amiri:wght@400;700&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --pine:#2F3B26;
+    --forest:#4B5C3D;
+    --forest-dark:#3A4830;
+    --sage:#8B9A78;
+    --sage-line:#D8D2BC;
+    --cream:#FBF7EC;
+    --sand:#F0E9D6;
+    --sand-2:#E9E0C8;
+    --gold:#B4914F;
+    --gold-light:#D7B978;
+    --white:#FFFFFF;
+    --ink:#20261B;
+    --shadow: 0 12px 32px -12px rgba(47,59,38,0.25);
+    --radius-s: 6px;
+    --radius-m: 14px;
+    --radius-l: 26px;
+    --maxw: 1180px;
+  }
+
+  *,*::before,*::after{ box-sizing:border-box; }
+  html{ scroll-behavior:smooth; }
+  @media (prefers-reduced-motion: reduce){
+    html{ scroll-behavior:auto; }
+    *,*::before,*::after{ animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important; }
+  }
+
+  body{
+    margin:0;
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Manrope',sans-serif;
+    font-size:16px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .ar{
+    font-family:'Tajawal',sans-serif;
+    direction:rtl;
+    unicode-bidi:isolate;
+    color:var(--forest-dark);
+  }
+  h1 .ar, h2 .ar, h3 .ar, .ar-display{
+    font-family:'Amiri',serif;
+  }
+
+  img{ max-width:100%; display:block; }
+  a{ color:inherit; text-decoration:none; }
+  ul{ margin:0; padding:0; list-style:none; }
+  button{ font:inherit; background:none; border:none; cursor:pointer; color:inherit; }
+
+  .wrap{ max-width:var(--maxw); margin:0 auto; padding:0 28px; }
+
+  h1,h2,h3{
+    font-family:'Fraunces',serif;
+    font-weight:500;
+    line-height:1.15;
+    margin:0;
+    color:var(--pine);
+  }
+
+  :focus-visible{ outline:2.5px solid var(--gold); outline-offset:3px; border-radius:4px; }
+
+  .skip-link{
+    position:absolute; left:12px; top:-60px;
+    background:var(--pine); color:var(--cream); padding:10px 18px;
+    border-radius:var(--radius-s); z-index:200; transition:top .2s ease;
+  }
+  .skip-link:focus{ top:12px; }
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:10px;
+    padding:14px 26px; border-radius:999px; font-weight:700; font-size:15px;
+    white-space:nowrap; transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+    line-height:1.2;
+  }
+  .btn svg{ width:19px; height:19px; flex:none; }
+  .btn-primary{
+    background:var(--forest); color:var(--white);
+    box-shadow:0 10px 24px -8px rgba(75,92,61,0.55);
+  }
+  .btn-primary:hover{ background:var(--forest-dark); transform:translateY(-2px); }
+  .btn-gold{
+    background:var(--gold); color:var(--pine);
+    box-shadow:0 10px 24px -8px rgba(180,145,79,0.55);
+  }
+  .btn-gold:hover{ background:var(--gold-light); transform:translateY(-2px); }
+  .btn-outline{
+    background:transparent; color:var(--cream); border:1.5px solid rgba(251,247,236,0.55);
+  }
+  .btn-outline:hover{ background:rgba(251,247,236,0.12); border-color:var(--cream); }
+  .btn-outline-dark{
+    background:transparent; color:var(--forest-dark); border:1.5px solid var(--sage);
+  }
+  .btn-outline-dark:hover{ background:var(--sand-2); }
+  .btn-block{ width:100%; }
+  .btn-sm{ padding:10px 18px; font-size:13.5px; }
+
+  .btn-stack{ display:flex; flex-direction:column; align-items:flex-start; gap:1px; }
+  .btn-stack .en{ font-size:15px; }
+  .btn-stack .ar{ font-size:12.5px; color:inherit; opacity:.88; }
+
+  /* ---------- Logo ---------- */
+  .logo-icon{ width:100%; height:100%; color:var(--pine); }
+  .brand{ display:flex; align-items:center; gap:12px; }
+  .brand-mark{ width:46px; height:46px; flex:none; }
+  .brand-text{ display:flex; flex-direction:column; line-height:1.15; }
+  .brand-text .en{ font-family:'Fraunces',serif; font-weight:600; font-size:19px; color:var(--pine); letter-spacing:.2px; }
+  .brand-text .ar{ font-family:'Amiri',serif; font-size:14px; color:var(--sage); }
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky; top:0; z-index:100;
+    background:rgba(251,247,236,0.92); backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--sage-line);
+  }
+  .header-inner{ display:flex; align-items:center; justify-content:space-between; padding:14px 0; gap:20px; }
+  nav.main-nav{ display:flex; align-items:center; gap:30px; }
+  nav.main-nav a{
+    display:flex; flex-direction:column; gap:1px; padding:4px 0; position:relative;
+    font-weight:600; font-size:14.5px; color:var(--pine);
+  }
+  nav.main-nav a .ar{ font-size:11.5px; font-weight:400; color:var(--sage); }
+  nav.main-nav a::after{
+    content:""; position:absolute; left:0; bottom:-4px; width:0; height:2px; background:var(--gold);
+    transition:width .2s ease;
+  }
+  nav.main-nav a:hover::after, nav.main-nav a.active::after{ width:100%; }
+  .header-actions{ display:flex; align-items:center; gap:14px; }
+  .nav-toggle{
+    display:none; width:42px; height:42px; border-radius:10px; align-items:center; justify-content:center;
+    border:1px solid var(--sage-line);
+  }
+  .nav-toggle svg{ width:20px; height:20px; }
+
+  .mobile-panel{
+    display:none; flex-direction:column; gap:2px; padding:10px 28px 22px;
+    background:var(--cream); border-bottom:1px solid var(--sage-line);
+  }
+  .mobile-panel a{
+    display:flex; justify-content:space-between; align-items:baseline;
+    padding:13px 4px; border-bottom:1px solid var(--sage-line);
+    font-weight:600; font-size:15px; color:var(--pine);
+  }
+  .mobile-panel a .ar{ font-size:13px; font-weight:400; color:var(--sage); }
+  header.nav-open .mobile-panel{ display:flex; }
+
+  /* ---------- Page routing ---------- */
+  .page{ display:none; }
+  .page.active{ display:block; }
+
+  /* ---------- Hero ---------- */
+  .hero{
+    position:relative; overflow:hidden;
+    background:radial-gradient(120% 140% at 15% 0%, #3d4c30 0%, var(--pine) 55%, #232b1b 100%);
+    color:var(--cream);
+    padding:78px 0 96px;
+  }
+  .hero-grid{ display:grid; grid-template-columns:1.15fr 0.85fr; gap:50px; align-items:center; }
+  .hero-eyebrow{
+    display:flex; align-items:center; gap:9px; color:var(--gold-light); font-weight:700; font-size:13px;
+    letter-spacing:.3px; margin-bottom:22px;
+  }
+  .hero-eyebrow .dot{ width:6px; height:6px; border-radius:50%; background:var(--gold-light); }
+  .hero h1{
+    color:var(--cream); font-size:clamp(34px,4.6vw,58px); font-weight:500; letter-spacing:-0.5px;
+  }
+  .hero h1 .ar{
+    display:block; margin-top:14px; font-size:clamp(26px,3.4vw,40px); color:var(--gold-light); font-weight:400;
+  }
+  .hero p.lead{ margin-top:26px; max-width:520px; font-size:17.5px; color:#E7E2CE; }
+  .hero p.lead .ar{ display:block; margin-top:9px; font-size:16.5px; color:#C9C2A2; }
+  .hero-ctas{ display:flex; flex-wrap:wrap; gap:14px; margin-top:34px; }
+  .hero-note{ display:flex; align-items:center; gap:10px; margin-top:30px; color:#BFC4AE; font-size:13.5px; }
+  .hero-note svg{ width:16px; height:16px; flex:none; }
+
+  .hero-art{ position:relative; display:flex; align-items:center; justify-content:center; }
+  .hero-art .ring{
+    width:min(420px,92%); aspect-ratio:1/1; border-radius:50%;
+    border:1px solid rgba(251,247,236,0.18);
+    display:flex; align-items:center; justify-content:center; position:relative;
+  }
+  .hero-art .ring::before{
+    content:""; position:absolute; inset:26px; border-radius:50%; border:1px solid rgba(251,247,236,0.1);
+  }
+  .hero-mark{ width:64%; height:64%; color:var(--gold-light); opacity:.95; }
+  .hero-art .petal-bg{
+    position:absolute; inset:0; color:rgba(251,247,236,0.05); pointer-events:none;
+  }
+
+  /* ---------- Trust strip ---------- */
+  .trust-strip{ background:var(--sand); border-bottom:1px solid var(--sage-line); }
+  .trust-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:0;
+  }
+  .trust-item{
+    display:flex; align-items:center; gap:12px; padding:22px 20px;
+    border-inline-start:1px solid var(--sage-line);
+  }
+  .trust-item:first-child{ border-inline-start:none; }
+  .trust-item svg{ width:26px; height:26px; flex:none; color:var(--forest); }
+  .trust-item .label .en{ font-weight:700; font-size:13.5px; color:var(--pine); }
+  .trust-item .label .ar{ font-size:12px; color:var(--sage); margin-top:1px; }
+
+  /* ---------- Section shell ---------- */
+  section.block{ padding:88px 0; }
+  .section-head{ max-width:660px; margin-bottom:52px; }
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:9px; color:var(--gold); font-weight:700; font-size:12.5px;
+    margin-bottom:14px;
+  }
+  .eyebrow .en{}
+  .eyebrow .ar{ color:var(--sage); font-weight:400; }
+  .eyebrow::before{ content:""; width:26px; height:1.5px; background:var(--gold); display:inline-block; }
+  .section-head h2{ font-size:clamp(26px,3.2vw,38px); }
+  .section-head h2 .ar{ display:block; margin-top:8px; font-size:clamp(19px,2.4vw,26px); color:var(--sage); font-weight:400; }
+  .section-head p{ margin-top:18px; color:#4C5641; font-size:16px; max-width:560px; }
+  .section-head p .ar{ display:block; margin-top:6px; color:var(--sage); font-size:15px; }
+
+  /* ---------- Services overview (home) ---------- */
+  .svc-overview{ display:flex; flex-direction:column; gap:26px; }
+  .svc-card{
+    display:grid; grid-template-columns:0.85fr 1.15fr; gap:0;
+    background:var(--white); border:1px solid var(--sage-line); border-radius:var(--radius-l);
+    overflow:hidden; box-shadow:var(--shadow);
+  }
+  .svc-card.reverse{ grid-template-columns:1.15fr 0.85fr; }
+  .svc-card.reverse .svc-visual{ order:2; }
+  .svc-visual{
+    background:linear-gradient(155deg,var(--forest) 0%, var(--pine) 100%);
+    display:flex; align-items:center; justify-content:center; padding:46px; position:relative; min-height:260px;
+  }
+  .svc-visual svg{ width:46%; color:var(--gold-light); }
+  .svc-visual .tag{
+    position:absolute; top:22px; inset-inline-start:22px; color:var(--gold-light); font-size:12px; font-weight:700;
+    letter-spacing:.3px; display:flex; flex-direction:column; gap:1px;
+  }
+  .svc-visual .tag .ar{ color:#CFC79E; font-weight:400; }
+  .svc-content{ padding:42px 44px; display:flex; flex-direction:column; gap:16px; }
+  .svc-content h3{ font-size:24px; }
+  .svc-content h3 .ar{ display:block; margin-top:6px; font-size:18px; color:var(--sage); font-weight:400; }
+  .svc-content > p{ color:#4C5641; font-size:15px; }
+  .svc-content > p .ar{ display:block; margin-top:5px; color:var(--sage); font-size:14px; }
+  .svc-list{ display:flex; flex-wrap:wrap; gap:9px; margin:6px 0 4px; }
+  .svc-chip{
+    display:flex; flex-direction:column; gap:0; padding:9px 14px; background:var(--sand); border:1px solid var(--sage-line);
+    border-radius:999px;
+  }
+  .svc-chip .en{ font-size:12.5px; font-weight:700; color:var(--pine); }
+  .svc-chip .ar{ font-size:11px; color:var(--sage); }
+  .svc-content .btn{ align-self:flex-start; margin-top:8px; }
+
+  /* ---------- Home-visit band ---------- */
+  .band{
+    background:var(--forest); color:var(--cream); padding:64px 0; position:relative; overflow:hidden;
+  }
+  .band-grid{ display:grid; grid-template-columns:auto 1fr auto; gap:36px; align-items:center; }
+  .band-icon{ width:64px; height:64px; flex:none; color:var(--gold-light); }
+  .band h3{ color:var(--cream); font-size:24px; }
+  .band h3 .ar{ display:block; margin-top:6px; font-size:18px; color:var(--gold-light); font-weight:400; }
+  .band p{ margin-top:10px; color:#DCE0CC; font-size:15px; max-width:520px; }
+  .band p .ar{ display:block; margin-top:5px; color:#B9BF9E; font-size:14px; }
+
+  /* ---------- Why choose us ---------- */
+  .why-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:22px; }
+  .why-card{
+    background:var(--white); border:1px solid var(--sage-line); border-radius:var(--radius-m); padding:30px 26px;
+    transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .why-card:hover{ transform:translateY(-4px); box-shadow:var(--shadow); }
+  .why-card svg{ width:30px; height:30px; color:var(--gold); margin-bottom:16px; }
+  .why-card h3{ font-size:17px; }
+  .why-card h3 .ar{ display:block; margin-top:5px; font-size:14.5px; color:var(--sage); font-weight:400; }
+  .why-card p{ margin-top:10px; font-size:13.5px; color:#59634C; }
+  .why-card p .ar{ display:block; margin-top:4px; font-size:12.5px; color:var(--sage); }
+
+  /* ---------- How it works ---------- */
+  .steps{ background:var(--sand); }
+  .steps-grid{ display:grid; grid-template-columns:repeat(4,1fr); gap:0; position:relative; }
+  .step{ padding:0 22px; position:relative; }
+  .step:not(:first-child)::before{
+    content:""; position:absolute; top:22px; inset-inline-start:0; width:100%; height:1px; background:var(--sage-line);
+  }
+  .step-num{
+    width:44px; height:44px; border-radius:50%; background:var(--pine); color:var(--gold-light);
+    display:flex; align-items:center; justify-content:center; font-family:'Fraunces',serif; font-size:17px; font-weight:600;
+    position:relative; z-index:2; margin-bottom:20px;
+  }
+  .step h3{ font-size:16.5px; }
+  .step h3 .ar{ display:block; margin-top:5px; font-size:14px; color:var(--sage); font-weight:400; }
+  .step p{ margin-top:8px; font-size:13.5px; color:#59634C; }
+  .step p .ar{ display:block; margin-top:4px; font-size:12.5px; color:var(--sage); }
+
+  /* ---------- Quote ---------- */
+  .quote-band{ padding:90px 0; text-align:center; }
+  .quote-band blockquote{
+    margin:0 auto; max-width:680px; font-family:'Fraunces',serif; font-style:italic; font-weight:400;
+    font-size:clamp(22px,2.8vw,30px); color:var(--pine); line-height:1.45;
+  }
+  .quote-band blockquote .ar{
+    display:block; margin-top:16px; font-style:normal; font-family:'Amiri',serif; font-size:clamp(19px,2.2vw,24px);
+    color:var(--sage);
+  }
+  .quote-band .quote-mark{ width:34px; height:34px; color:var(--gold); margin:0 auto 22px; }
+
+  /* ---------- Final CTA ---------- */
+  .final-cta{
+    background:linear-gradient(155deg,#3A4830 0%, var(--pine) 100%); color:var(--cream); padding:90px 0; text-align:center;
+  }
+  .final-cta h2{ color:var(--cream); font-size:clamp(28px,3.6vw,42px); }
+  .final-cta h2 .ar{ display:block; margin-top:12px; color:var(--gold-light); font-size:clamp(21px,2.6vw,28px); font-weight:400; }
+  .final-cta p{ margin:20px auto 34px; max-width:480px; color:#D6DAC3; font-size:15.5px; }
+  .final-cta p .ar{ display:block; margin-top:6px; color:#AEB495; font-size:14.5px; }
+  .final-cta .hero-ctas{ justify-content:center; }
+  .final-info{
+    display:flex; justify-content:center; gap:44px; margin-top:52px; flex-wrap:wrap;
+    border-top:1px solid rgba(251,247,236,0.15); padding-top:36px;
+  }
+  .final-info .item{ text-align:start; }
+  .final-info .item .k{ font-size:11.5px; letter-spacing:.4px; color:var(--gold-light); font-weight:700; }
+  .final-info .item .k .ar{ font-weight:400; color:#B9BF9E; }
+  .final-info .item .v{ margin-top:6px; font-size:14.5px; color:var(--cream); }
+  .final-info .item .v .ar{ display:block; color:#C9CCB6; font-size:13px; margin-top:2px; }
+
+  /* ---------- Services page ---------- */
+  .page-header{ background:var(--sand); padding:60px 0 44px; border-bottom:1px solid var(--sage-line); }
+  .breadcrumb{ display:flex; gap:8px; align-items:center; font-size:12.5px; color:var(--sage); margin-bottom:18px; }
+  .breadcrumb a{ font-weight:700; color:var(--forest); }
+  .services-grid{ display:grid; grid-template-columns:repeat(3,1fr); gap:24px; margin-top:0; }
+  .service-card{
+    background:var(--white); border:1px solid var(--sage-line); border-radius:var(--radius-m); padding:30px;
+    display:flex; flex-direction:column; gap:14px; transition:transform .2s ease, box-shadow .2s ease;
+  }
+  .service-card:hover{ transform:translateY(-4px); box-shadow:var(--shadow); }
+  .service-card .icon{ width:38px; height:38px; color:var(--forest); }
+  .service-card .meta{ display:flex; gap:8px; flex-wrap:wrap; }
+  .service-card .meta span{
+    font-size:11.5px; font-weight:700; color:var(--gold); background:var(--sand); border:1px solid var(--sage-line);
+    padding:5px 10px; border-radius:999px;
+  }
+  .service-card h3{ font-size:19px; }
+  .service-card h3 .ar{ display:block; margin-top:5px; font-size:15.5px; color:var(--sage); font-weight:400; }
+  .service-card p{ font-size:13.8px; color:#59634C; flex:1; }
+  .service-card p .ar{ display:block; margin-top:4px; color:var(--sage); font-size:12.8px; }
+  .service-card .btn{ margin-top:4px; }
+  .category-title{ margin:64px 0 26px; display:flex; align-items:baseline; gap:12px; }
+  .category-title h2{ font-size:23px; }
+  .category-title .ar{ font-size:17px; color:var(--sage); font-weight:400; }
+  .category-title:first-of-type{ margin-top:0; }
+
+  .price-note{
+    margin-top:56px; background:var(--sand); border:1px dashed var(--sage); border-radius:var(--radius-m);
+    padding:24px 28px; display:flex; gap:16px; align-items:flex-start;
+  }
+  .price-note svg{ width:24px; height:24px; color:var(--gold); flex:none; margin-top:2px; }
+  .price-note .en{ font-size:14px; font-weight:700; color:var(--pine); }
+  .price-note .ar{ font-size:13px; color:var(--sage); margin-top:4px; }
+
+  /* ---------- Legal pages ---------- */
+  .legal-body{ max-width:760px; }
+  .legal-body h2{ font-size:26px; margin-top:44px; }
+  .legal-body h2:first-child{ margin-top:0; }
+  .legal-body h2 .ar{ display:block; margin-top:7px; font-size:19px; color:var(--sage); font-weight:400; }
+  .legal-body p{ margin-top:12px; font-size:15px; color:#3F4A34; }
+  .legal-body p .ar{ display:block; margin-top:6px; color:var(--sage); font-size:14px; }
+  .legal-body .updated{ color:var(--sage); font-size:13px; margin-bottom:6px; }
+  .legal-body ul{ margin-top:12px; display:flex; flex-direction:column; gap:10px; }
+  .legal-body li{ font-size:14.5px; color:#3F4A34; padding-inline-start:20px; position:relative; }
+  .legal-body li::before{ content:"—"; position:absolute; inset-inline-start:0; color:var(--gold); }
+  .legal-body li .ar{ display:block; margin-top:4px; color:var(--sage); font-size:13.5px; }
+
+  /* ---------- Footer ---------- */
+  footer{ background:var(--pine); color:#CBD0BB; padding:70px 0 26px; }
+  .footer-grid{ display:grid; grid-template-columns:1.5fr 1fr 1fr 1.1fr; gap:40px; padding-bottom:48px; border-bottom:1px solid rgba(251,247,236,0.12); }
+  .footer-brand .brand-text .en{ color:var(--cream); }
+  .footer-brand p{ margin-top:16px; font-size:13.5px; color:#9CA486; max-width:280px; }
+  .footer-brand p .ar{ display:block; margin-top:6px; color:#828A6E; }
+  .footer-col h4{ font-family:'Fraunces',serif; font-weight:500; color:var(--cream); font-size:14.5px; margin-bottom:16px; }
+  .footer-col h4 .ar{ display:block; font-size:12.5px; color:var(--gold-light); font-weight:400; margin-top:2px; }
+  .footer-col ul{ display:flex; flex-direction:column; gap:11px; }
+  .footer-col a, .footer-col .line{ font-size:13.5px; color:#B7BE9F; display:flex; flex-direction:column; }
+  .footer-col a:hover{ color:var(--cream); }
+  .footer-col .ar{ font-size:12px; color:#828A6E; margin-top:1px; }
+  .footer-bottom{
+    display:flex; justify-content:space-between; align-items:center; padding-top:26px; flex-wrap:wrap; gap:12px;
+    font-size:12.5px; color:#828A6E;
+  }
+  .footer-bottom .ar{ color:#6E7660; }
+
+  /* ---------- Floating WhatsApp ---------- */
+  .wa-float{
+    position:fixed; z-index:150; inset-inline-end:24px; bottom:24px;
+    width:60px; height:60px; border-radius:50%; background:var(--forest); color:var(--white);
+    display:flex; align-items:center; justify-content:center; box-shadow:0 14px 30px -8px rgba(47,59,38,0.5);
+  }
+  .wa-float svg{ width:28px; height:28px; }
+  .wa-float::before{
+    content:""; position:absolute; inset:-6px; border-radius:50%; border:2px solid var(--forest); opacity:.5;
+    animation:pulse-ring 2.6s ease-out infinite;
+  }
+  @keyframes pulse-ring{
+    0%{ transform:scale(0.85); opacity:.55; }
+    75%{ transform:scale(1.35); opacity:0; }
+    100%{ transform:scale(1.35); opacity:0; }
+  }
+  @media (prefers-reduced-motion: reduce){ .wa-float::before{ animation:none; display:none; } }
+
+  /* ---------- Hero load-in (single orchestrated moment) ---------- */
+  .hero-anim{ opacity:0; transform:translateY(14px); animation:hero-in .8s ease forwards; }
+  .hero-anim.d1{ animation-delay:.05s; }
+  .hero-anim.d2{ animation-delay:.18s; }
+  .hero-anim.d3{ animation-delay:.30s; }
+  .hero-anim.d4{ animation-delay:.42s; }
+  @keyframes hero-in{ to{ opacity:1; transform:translateY(0); } }
+  @media (prefers-reduced-motion: reduce){ .hero-anim{ opacity:1; transform:none; animation:none; } }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:980px){
+    nav.main-nav{ display:none; }
+    .nav-toggle{ display:flex; }
+    .hero-grid{ grid-template-columns:1fr; }
+    .hero-art{ order:-1; margin-bottom:10px; }
+    .hero-art .ring{ width:220px; }
+    .trust-grid{ grid-template-columns:repeat(2,1fr); }
+    .trust-item{ border-inline-start:none; border-top:1px solid var(--sage-line); }
+    .trust-item:nth-child(1),.trust-item:nth-child(2){ border-top:none; }
+    .svc-card, .svc-card.reverse{ grid-template-columns:1fr; }
+    .svc-card.reverse .svc-visual{ order:0; }
+    .band-grid{ grid-template-columns:1fr; text-align:center; }
+    .band-icon{ margin:0 auto; }
+    .band .hero-ctas{ justify-content:center; }
+    .why-grid{ grid-template-columns:repeat(2,1fr); }
+    .steps-grid{ grid-template-columns:repeat(2,1fr); row-gap:36px; }
+    .step:nth-child(3)::before,.step:nth-child(1)::before{ display:none; }
+    .services-grid{ grid-template-columns:repeat(2,1fr); }
+    .footer-grid{ grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width:620px){
+    .wrap{ padding:0 20px; }
+    section.block{ padding:64px 0; }
+    .why-grid{ grid-template-columns:1fr; }
+    .steps-grid{ grid-template-columns:1fr; }
+    .step::before{ display:none !important; }
+    .services-grid{ grid-template-columns:1fr; }
+    .footer-grid{ grid-template-columns:1fr; gap:32px; }
+    .final-info{ gap:26px; justify-content:flex-start; }
+    .hero{ padding:52px 0 64px; }
+    .header-actions .btn-stack .ar{ display:none; }
+  }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to content / تخطَّ إلى المحتوى</a>
+
+<!-- Shared logo mark definition -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="logo-mark" viewBox="0 0 200 200">
+    <circle cx="100" cy="100" r="92" fill="none" stroke="currentColor" stroke-width="3"/>
+    <g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M128,44 A52,52 0 1 0 154,112 A42,42 0 0 1 128,44 Z"/>
+      <path d="M104,70 C112,82 118,90 118,98 A14,14 0 0 1 90,98 C90,90 96,82 104,70 Z"/>
+      <path d="M62,146 C80,138 94,154 112,146 C130,138 142,150 150,146"/>
+      <path d="M74,160 C88,154 100,166 116,160 C128,155 136,162 142,160"/>
+    </g>
+    <circle cx="150" cy="62" r="3" fill="currentColor"/>
+    <circle cx="162" cy="82" r="2" fill="currentColor"/>
+  </symbol>
+</svg>
+
+<!-- ============ HEADER ============ -->
+<header id="site-header">
+  <div class="wrap header-inner">
+    <a href="#home" class="brand" data-route="home" aria-label="Sakina Spa home">
+      <span class="brand-mark"><svg class="logo-icon"><use href="#logo-mark"/></svg></span>
+      <span class="brand-text">
+        <span class="en">Sakina Spa</span>
+        <span class="ar">سكينة سبا</span>
+      </span>
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <a href="#home" data-route="home"><span class="en">Home</span><span class="ar">الرئيسية</span></a>
+      <a href="#services" data-route="services"><span class="en">Services</span><span class="ar">الخدمات</span></a>
+      <a href="#home" data-route="home" data-scroll="why"><span class="en">About</span><span class="ar">من نحن</span></a>
+      <a href="#home" data-route="home" data-scroll="cta"><span class="en">Contact</span><span class="ar">تواصل معنا</span></a>
+    </nav>
+
+    <div class="header-actions">
+      <a class="btn btn-primary btn-sm wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book a massage session. / مرحبًا سكينة سبا 👋 أرغب في حجز جلسة تدليك.">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.74.46 3.44 1.32 4.94L2.05 22l5.27-1.38a9.9 9.9 0 0 0 4.72 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.1h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.26-8.24 8.26zm4.52-6.17c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.48-.01-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.53.12.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+        <span class="btn-stack">
+          <span class="en">WhatsApp Us</span>
+          <span class="ar">راسلونا</span>
+        </span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Open menu" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="mobile-panel" id="mobilePanel">
+    <a href="#home" data-route="home"><span class="en">Home</span><span class="ar">الرئيسية</span></a>
+    <a href="#services" data-route="services"><span class="en">Services</span><span class="ar">الخدمات</span></a>
+    <a href="#home" data-route="home" data-scroll="why"><span class="en">About</span><span class="ar">من نحن</span></a>
+    <a href="#home" data-route="home" data-scroll="cta"><span class="en">Contact</span><span class="ar">تواصل معنا</span></a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ HOME PAGE ============ -->
+<div class="page active" data-page="home">
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="hero-eyebrow hero-anim d1"><span class="dot"></span><span class="en">Massage &amp; Body Care · Riyadh</span></div>
+        <h1 class="hero-anim d2">Where tension meets its end.<span class="ar">حيث يذوب التوتر تمامًا</span></h1>
+        <p class="lead hero-anim d3">Sakina Spa brings professional massage and body care to Riyadh — in our studio or at your home — with every session booked in minutes on WhatsApp.<span class="ar">تقدّم سكينة سبا جلسات تدليك احترافية وعناية بالجسم في الرياض، داخل الاستوديو أو في منزلكم، مع حجز يتم خلال دقائق عبر واتساب.</span></p>
+        <div class="hero-ctas hero-anim d4">
+          <a class="btn btn-gold wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book a session. / مرحبًا سكينة سبا 👋 أرغب في حجز جلسة.">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.74.46 3.44 1.32 4.94L2.05 22l5.27-1.38a9.9 9.9 0 0 0 4.72 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.1h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.26-8.24 8.26zm4.52-6.17c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.48-.01-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.53.12.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+            <span class="btn-stack"><span class="en">Chat on WhatsApp</span><span class="ar">تواصل عبر واتساب</span></span>
+          </a>
+          <a class="btn btn-outline" href="#services" data-route="services">
+            <span class="btn-stack"><span class="en">View Services</span><span class="ar">استعراض الخدمات</span></span>
+          </a>
+        </div>
+        <div class="hero-note hero-anim d4">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg>
+          <span>Daily 10 AM – 11 PM &nbsp;·&nbsp; Riyadh, Saudi Arabia</span>
+        </div>
+      </div>
+      <div class="hero-art hero-anim d3">
+        <div class="ring">
+          <svg class="hero-mark" viewBox="0 0 200 200"><use href="#logo-mark"/></svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST STRIP -->
+  <div class="trust-strip">
+    <div class="wrap trust-grid">
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v6c0 5 3.8 8.7 9 10 5.2-1.3 9-5 9-10V6l-9-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+        <span class="label"><span class="en">Licensed Therapists</span><span class="ar">معالجون مرخصون</span></span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h6l1 5-4 3-4-3 1-5Z"/><path d="M8 10c-2 2-3 4-3 7a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4c0-3-1-5-3-7"/></svg>
+        <span class="label"><span class="en">Premium Oils &amp; Products</span><span class="ar">زيوت ومنتجات فاخرة</span></span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-5h4v5"/></svg>
+        <span class="label"><span class="en">Studio or Home Visit</span><span class="ar">في الاستوديو أو زيارة منزلية</span></span>
+      </div>
+      <div class="trust-item">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M8 12.5l2.5 2.5L16 9"/></svg>
+        <span class="label"><span class="en">Instant WhatsApp Booking</span><span class="ar">حجز فوري عبر واتساب</span></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- SERVICES OVERVIEW -->
+  <section class="block" id="services-overview">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow"><span class="en">What We Offer</span> <span class="ar">ما نقدّمه</span></div>
+        <h2>Two ways to care for the body.<span class="ar">طريقتان للعناية بالجسم</span></h2>
+        <p>Massage is our core service, paired with body care treatments for a complete visit — chosen and confirmed over a quick WhatsApp chat.<span class="ar">التدليك هو خدمتنا الأساسية، إلى جانب علاجات العناية بالجسم لتجربة متكاملة، تُختار وتُؤكَّد عبر محادثة سريعة على واتساب.</span></p>
+      </div>
+
+      <div class="svc-overview">
+        <article class="svc-card">
+          <div class="svc-visual">
+            <span class="tag"><span class="en">Signature Service</span><span class="ar">خدمتنا الرئيسية</span></span>
+            <svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M40,120 C55,140 75,150 100,150 C125,150 145,140 160,120" /><path d="M55,100 C65,115 82,122 100,122 C118,122 135,115 145,100" /><path d="M100,80 C90,68 90,48 100,38 C110,48 110,68 100,80" transform="rotate(-20 100 80)"/><path d="M100,80 C90,68 90,48 100,38 C110,48 110,68 100,80"/><path d="M100,80 C90,68 90,48 100,38 C110,48 110,68 100,80" transform="rotate(20 100 80)"/></svg>
+          </div>
+          <div class="svc-content">
+            <h3>Massage Therapy<span class="ar">علاج بالتدليك</span></h3>
+            <p>Relaxation and therapeutic sessions performed with intentional pressure and pacing, matched to how you feel that day.<span class="ar">جلسات استرخاء وعلاج تُقدَّم بضغط وإيقاع مدروسَين، تتكيّف مع حالتكم في ذلك اليوم.</span></p>
+            <div class="svc-list">
+              <span class="svc-chip"><span class="en">Swedish Relaxation</span><span class="ar">تدليك سويدي استرخائي</span></span>
+              <span class="svc-chip"><span class="en">Deep Tissue</span><span class="ar">الأنسجة العميقة</span></span>
+              <span class="svc-chip"><span class="en">Hot Stone</span><span class="ar">الأحجار الساخنة</span></span>
+              <span class="svc-chip"><span class="en">Aromatherapy</span><span class="ar">العلاج بالزيوت العطرية</span></span>
+            </div>
+            <a class="btn btn-outline-dark btn-sm" href="#services" data-route="services"><span class="btn-stack"><span class="en">Explore Massage Therapy</span><span class="ar">اكتشف خدمة التدليك</span></span></a>
+          </div>
+        </article>
+
+        <article class="svc-card reverse">
+          <div class="svc-visual">
+            <span class="tag"><span class="en">Also Available</span><span class="ar">خدمة إضافية</span></span>
+            <svg viewBox="0 0 200 200" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="100" cy="90" r="34"/><path d="M100,56 L100,44"/><path d="M124,66 L133,57"/><path d="M76,66 L67,57"/><path d="M100,140 C88,140 78,150 78,162" /><path d="M100,140 C112,140 122,150 122,162"/></svg>
+          </div>
+          <div class="svc-content">
+            <h3>Body Care<span class="ar">العناية بالجسم</span></h3>
+            <p>Complementary treatments that refresh and nourish the skin, rounding out your visit from head to toe.<span class="ar">علاجات مكمّلة تُجدّد نضارة البشرة وتُرطّبها، لتكتمل تجربة زيارتكم.</span></p>
+            <div class="svc-list">
+              <span class="svc-chip"><span class="en">Body Scrub</span><span class="ar">تقشير الجسم</span></span>
+              <span class="svc-chip"><span class="en">Detox Wrap</span><span class="ar">لفائف إزالة السموم</span></span>
+              <span class="svc-chip"><span class="en">Deep Moisture</span><span class="ar">ترطيب عميق</span></span>
+            </div>
+            <a class="btn btn-outline-dark btn-sm" href="#services" data-route="services"><span class="btn-stack"><span class="en">Explore Body Care</span><span class="ar">اكتشف العناية بالجسم</span></span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOME VISIT BAND -->
+  <div class="band">
+    <div class="wrap band-grid">
+      <svg class="band-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-5h4v5"/></svg>
+      <div>
+        <h3>Studio comfort, or your own space.<span class="ar">راحة الاستوديو، أو في مساحتكم الخاصة</span></h3>
+        <p>Visit our calm, private studio, or have your session delivered to your home anywhere in Riyadh — same trained therapists, same hygiene standards, either way.<span class="ar">تفضّلوا بزيارة استوديونا الهادئ والخاص، أو احصلوا على جلستكم في منزلكم بأي مكان في الرياض — نفس المعالجين المدرَّبين، ونفس معايير النظافة، في الحالتين.</span></p>
+      </div>
+      <a class="btn btn-gold wa-link" data-msg="Hello Sakina Spa 👋 I'd like a home visit session. / مرحبًا سكينة سبا 👋 أرغب في جلسة زيارة منزلية.">
+        <span class="btn-stack"><span class="en">Book a Home Visit</span><span class="ar">احجز زيارة منزلية</span></span>
+      </a>
+    </div>
+  </div>
+
+  <!-- WHY CHOOSE US -->
+  <section class="block" id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow"><span class="en">Why Sakina Spa</span> <span class="ar">لماذا سكينة سبا</span></div>
+        <h2>Care that stays consistent, every visit.<span class="ar">عناية ثابتة الجودة في كل زيارة</span></h2>
+        <p>We built Sakina Spa around one idea: professional care deserves a calm, unhurried space and a team you can trust.<span class="ar">أسسنا سكينة سبا على فكرة واحدة: العناية الاحترافية تستحق مساحة هادئة، وفريقًا يمكن الوثوق به.</span></p>
+      </div>
+      <div class="why-grid">
+        <div class="why-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 3 6v6c0 5 3.8 8.7 9 10 5.2-1.3 9-5 9-10V6l-9-4Z"/></svg>
+          <h3>Trained Professionals<span class="ar">متخصصون مدرَّبون</span></h3>
+          <p>Every therapist is trained in proper technique and attentive client care.<span class="ar">كل معالج مدرَّب على التقنيات الصحيحة والعناية الدقيقة بالعملاء.</span></p>
+        </div>
+        <div class="why-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12a8 8 0 1 0 16 0 8 8 0 0 0-16 0Z"/><path d="M12 8v4l3 2"/></svg>
+          <h3>Consistent Standards<span class="ar">معايير ثابتة</span></h3>
+          <p>The same high standard of hygiene and professionalism on every visit.<span class="ar">نفس المستوى العالي من النظافة والاحترافية في كل زيارة.</span></p>
+        </div>
+        <div class="why-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.5-9.5-9A5.5 5.5 0 0 1 12 6a5.5 5.5 0 0 1 9.5 6c-2.5 4.5-9.5 9-9.5 9Z"/></svg>
+          <h3>Comfort First<span class="ar">راحتكم أولًا</span></h3>
+          <p>Room, temperature, and pacing are all shaped around how you want to feel.<span class="ar">الغرفة ودرجة الحرارة ووتيرة الجلسة، جميعها مصممة حول راحتكم.</span></p>
+        </div>
+        <div class="why-card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5Z"/></svg>
+          <h3>Clear Communication<span class="ar">تواصل واضح</span></h3>
+          <p>Straightforward WhatsApp booking — no back-and-forth, no confusion.<span class="ar">حجز مباشر عبر واتساب، بلا تعقيد أو تأخير.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="block steps">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow"><span class="en">Booking</span> <span class="ar">الحجز</span></div>
+        <h2>From message to session, in four steps.<span class="ar">من الرسالة إلى الجلسة، في أربع خطوات</span></h2>
+      </div>
+      <div class="steps-grid">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h3>Message Us<span class="ar">راسلونا</span></h3>
+          <p>Send a WhatsApp message with your preferred service and time.<span class="ar">أرسلوا رسالة واتساب مع الخدمة والوقت المفضّلين.</span></p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h3>We Confirm<span class="ar">نؤكد الموعد</span></h3>
+          <p>We reply quickly to confirm availability and any details.<span class="ar">نرد بسرعة لتأكيد التوفر والتفاصيل.</span></p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h3>Studio or Home<span class="ar">الاستوديو أو المنزل</span></h3>
+          <p>Come to our private room, or we come to your location in Riyadh.<span class="ar">تفضّلوا إلى غرفتنا الخاصة، أو نأتي إلى موقعكم في الرياض.</span></p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h3>Relax &amp; Recover<span class="ar">استرخوا واستعيدوا نشاطكم</span></h3>
+          <p>Enjoy a session with a trained professional, fully at ease.<span class="ar">استمتعوا بجلستكم مع متخصص مدرَّب، براحة تامة.</span></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote-band">
+    <div class="wrap">
+      <svg class="quote-mark" viewBox="0 0 24 24" fill="currentColor"><path d="M7 7h4v4c0 3-2 5-5 5v-2c1.5 0 3-1 3-3H7V7Zm8 0h4v4c0 3-2 5-5 5v-2c1.5 0 3-1 3-3h-2V7Z"/></svg>
+      <blockquote>
+        Recovery should feel as good as it works.
+        <span class="ar">التعافي يجب أن يكون شعوره جميلًا بقدر فعاليته</span>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final-cta" id="cta">
+    <div class="wrap">
+      <h2>Ready to feel lighter?<span class="ar">جاهزون لتشعروا بخفة أكبر؟</span></h2>
+      <p>Message us on WhatsApp — we're happy to help you choose the right service and time.<span class="ar">راسلونا عبر واتساب، ويسعدنا مساعدتكم في اختيار الخدمة والوقت المناسبين.</span></p>
+      <div class="hero-ctas">
+        <a class="btn btn-gold wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book a session. / مرحبًا سكينة سبا 👋 أرغب في حجز جلسة.">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.74.46 3.44 1.32 4.94L2.05 22l5.27-1.38a9.9 9.9 0 0 0 4.72 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.1h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.26-8.24 8.26zm4.52-6.17c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.48-.01-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.53.12.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+          <span class="btn-stack"><span class="en">Chat on WhatsApp</span><span class="ar">تواصل عبر واتساب</span></span>
+        </a>
+      </div>
+      <div class="final-info">
+        <div class="item">
+          <div class="k"><span class="en">Location</span> <span class="ar">الموقع</span></div>
+          <div class="v"><span class="en">Riyadh, Saudi Arabia</span><span class="ar">الرياض، المملكة العربية السعودية</span></div>
+        </div>
+        <div class="item">
+          <div class="k"><span class="en">Hours</span> <span class="ar">أوقات العمل</span></div>
+          <div class="v"><span class="en">Daily, 10 AM – 11 PM</span><span class="ar">يوميًا، 10 صباحًا – 11 مساءً</span></div>
+        </div>
+        <div class="item">
+          <div class="k"><span class="en">Booking</span> <span class="ar">الحجز</span></div>
+          <div class="v"><span class="en">WhatsApp only</span><span class="ar">عبر واتساب فقط</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<!-- ============ SERVICES PAGE ============ -->
+<div class="page" data-page="services">
+  <div class="page-header">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="#home" data-route="home">Home / الرئيسية</a><span>/</span><span>Services / الخدمات</span></div>
+      <h1 style="font-size:clamp(28px,3.6vw,42px);">Our Services<span class="ar" style="display:block;margin-top:10px;font-size:clamp(21px,2.6vw,28px);color:var(--sage);font-weight:400;">خدماتنا</span></h1>
+      <p style="margin-top:16px;max-width:560px;color:#4C5641;font-size:15.5px;">Every session is performed by a trained therapist, in-studio or at your home, anywhere in Riyadh.<span class="ar" style="display:block;margin-top:6px;color:var(--sage);font-size:14.5px;">تُقدَّم كل جلسة على يد معالج مدرَّب، داخل الاستوديو أو في منزلكم، بأي مكان في الرياض.</span></p>
+    </div>
+  </div>
+
+  <section class="block">
+    <div class="wrap">
+
+      <div class="category-title">
+        <h2>Massage Therapy</h2><span class="ar">علاج بالتدليك</span>
+      </div>
+      <div class="services-grid">
+
+        <article class="service-card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12c1.5 2 3.5 3 8 3s6.5-1 8-3"/><path d="M6 9c1 1.5 2.5 2.3 6 2.3S17 10.5 18 9"/></svg>
+          <div class="meta"><span>60–90 min</span></div>
+          <h3>Swedish Relaxation<span class="ar">تدليك سويدي استرخائي</span></h3>
+          <p>Long, flowing strokes at a gentle pace to ease everyday tension and calm the mind.<span class="ar">حركات طويلة ومتدفقة بوتيرة هادئة لتخفيف توتر اليوم وتهدئة الذهن.</span></p>
+          <a class="btn btn-outline-dark btn-sm wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book: Swedish Relaxation Massage. / مرحبًا سكينة سبا 👋 أرغب في حجز: تدليك سويدي استرخائي.">
+            <span class="btn-stack"><span class="en">Book This</span><span class="ar">احجز هذه الخدمة</span></span>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18"/><path d="M6 8c0-3 2.5-5 6-5s6 2 6 5-2.5 5-6 5-6-2-6-5Z"/><path d="M7 21c0-3 2-5 5-5s5 2 5 5"/></svg>
+          <div class="meta"><span>60–90 min</span></div>
+          <h3>Deep Tissue<span class="ar">تدليك الأنسجة العميقة</span></h3>
+          <p>Firm, targeted pressure that works into deeper muscle layers to release chronic tightness.<span class="ar">ضغط قوي ومركّز يصل إلى الطبقات العميقة للعضلات لتخفيف التوتر المزمن.</span></p>
+          <a class="btn btn-outline-dark btn-sm wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book: Deep Tissue Massage. / مرحبًا سكينة سبا 👋 أرغب في حجز: تدليك الأنسجة العميقة.">
+            <span class="btn-stack"><span class="en">Book This</span><span class="ar">احجز هذه الخدمة</span></span>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="7" cy="8" r="2.2"/><circle cx="12" cy="6" r="2.2"/><circle cx="17" cy="9" r="2.2"/><circle cx="10" cy="15" r="2.4"/><circle cx="16" cy="16" r="2"/></svg>
+          <div class="meta"><span>75–90 min</span></div>
+          <h3>Hot Stone<span class="ar">تدليك بالأحجار الساخنة</span></h3>
+          <p>Warmed smooth stones combined with massage technique to melt away deep-seated tension.<span class="ar">أحجار ناعمة دافئة تُدمج مع تقنيات التدليك لإذابة التوتر العميق.</span></p>
+          <a class="btn btn-outline-dark btn-sm wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book: Hot Stone Massage. / مرحبًا سكينة سبا 👋 أرغب في حجز: تدليك بالأحجار الساخنة.">
+            <span class="btn-stack"><span class="en">Book This</span><span class="ar">احجز هذه الخدمة</span></span>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2h6l1 5-4 3-4-3 1-5Z"/><path d="M8 10c-2 2-3 4-3 7a4 4 0 0 0 4 4h6a4 4 0 0 0 4-4c0-3-1-5-3-7"/></svg>
+          <div class="meta"><span>60–75 min</span></div>
+          <h3>Aromatherapy<span class="ar">تدليك بالزيوت العطرية</span></h3>
+          <p>Relaxation massage with a blend of essential oils chosen to match how you'd like to feel.<span class="ar">تدليك استرخائي بمزيج من الزيوت العطرية يُختار وفق شعوركم المرغوب.</span></p>
+          <a class="btn btn-outline-dark btn-sm wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book: Aromatherapy Massage. / مرحبًا سكينة سبا 👋 أرغب في حجز: تدليك بالزيوت العطرية.">
+            <span class="btn-stack"><span class="en">Book This</span><span class="ar">احجز هذه الخدمة</span></span>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 3 4 14h7l-1 7 9-11h-7l1-7Z"/></svg>
+          <div class="meta"><span>60–90 min</span></div>
+          <h3>Sports Recovery<span class="ar">تدليك لتعافي الرياضيين</span></h3>
+          <p>Focused, athletic-recovery technique to ease muscle fatigue and support mobility.<span class="ar">تقنية مركّزة لتعافي الرياضيين، تخفف إجهاد العضلات وتدعم المرونة الحركية.</span></p>
+          <a class="btn btn-outline-dark btn-sm wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book: Sports Recovery Massage. / مرحبًا سكينة سبا 👋 أرغب في حجز: تدليك لتعافي الرياضيين.">
+            <span class="btn-stack"><span class="en">Book This</span><span class="ar">احجز هذه الخدمة</span></span>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4-3-8-6.5-8-11a5 5 0 0 1 8-4 5 5 0 0 1 8 4c0 4.5-4 8-8 11Z"/></svg>
+          <div class="meta"><span>45–60 min</span></div>
+          <h3>Reflexology<span class="ar">تدليك القدمين (الانعكاسي)</span></h3>
+          <p>Focused pressure-point work on the feet, believed to ease tension throughout the body.<span class="ar">عمل مركّز على نقاط ضغط القدمين، يُعتقد أنه يخفف التوتر في الجسم كاملًا.</span></p>
+          <a class="btn btn-outline-dark btn-sm wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book: Reflexology. / مرحبًا سكينة سبا 👋 أرغب في حجز: تدليك القدمين الانعكاسي.">
+            <span class="btn-stack"><span class="en">Book This</span><span class="ar">احجز هذه الخدمة</span></span>
+          </a>
+        </article>
+
+      </div>
+
+      <div class="category-title">
+        <h2>Body Care</h2><span class="ar">العناية بالجسم</span>
+      </div>
+      <div class="services-grid">
+
+        <article class="service-card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3c3 3 6 6.5 6 10a6 6 0 0 1-12 0c0-3.5 3-7 6-10Z"/></svg>
+          <div class="meta"><span>45–60 min</span></div>
+          <h3>Body Scrub &amp; Exfoliation<span class="ar">تقشير وتنظيف الجسم</span></h3>
+          <p>A full-body exfoliating treatment that lifts away dullness and leaves skin smooth.<span class="ar">علاج تقشير شامل يزيل خلايا الجلد الباهتة ويترك البشرة ناعمة.</span></p>
+          <a class="btn btn-outline-dark btn-sm wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book: Body Scrub &amp; Exfoliation. / مرحبًا سكينة سبا 👋 أرغب في حجز: تقشير وتنظيف الجسم.">
+            <span class="btn-stack"><span class="en">Book This</span><span class="ar">احجز هذه الخدمة</span></span>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="16" rx="3"/><path d="M9 9h6"/><path d="M9 13h6"/></svg>
+          <div class="meta"><span>45–60 min</span></div>
+          <h3>Detox Body Wrap<span class="ar">لفائف إزالة السموم</span></h3>
+          <p>A mineral-rich wrap treatment designed to refresh the skin and ease water retention.<span class="ar">لفافة غنية بالمعادن مصممة لتنشيط البشرة وتخفيف احتباس السوائل.</span></p>
+          <a class="btn btn-outline-dark btn-sm wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book: Detox Body Wrap. / مرحبًا سكينة سبا 👋 أرغب في حجز: لفائف إزالة السموم.">
+            <span class="btn-stack"><span class="en">Book This</span><span class="ar">احجز هذه الخدمة</span></span>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c2.5 4 5.5 7.5 5.5 11.5a5.5 5.5 0 1 1-11 0c0-4 3-7.5 5.5-11.5Z"/></svg>
+          <div class="meta"><span>45 min</span></div>
+          <h3>Deep Moisture Treatment<span class="ar">علاج الترطيب العميق</span></h3>
+          <p>An intensive moisturizing treatment that restores softness to dry or tired-looking skin.<span class="ar">علاج ترطيب مكثف يُعيد النعومة للبشرة الجافة أو المتعبة.</span></p>
+          <a class="btn btn-outline-dark btn-sm wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book: Deep Moisture Treatment. / مرحبًا سكينة سبا 👋 أرغب في حجز: علاج الترطيب العميق.">
+            <span class="btn-stack"><span class="en">Book This</span><span class="ar">احجز هذه الخدمة</span></span>
+          </a>
+        </article>
+
+        <article class="service-card">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+          <div class="meta"><span>45–60 min</span></div>
+          <h3>Skin Renewal<span class="ar">علاج تجديد نضارة البشرة</span></h3>
+          <p>A finishing treatment that brightens and evens the skin's texture after your session.<span class="ar">علاج ختامي يُبرز نضارة البشرة ويُحسّن ملمسها بعد جلستكم.</span></p>
+          <a class="btn btn-outline-dark btn-sm wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book: Skin Renewal Treatment. / مرحبًا سكينة سبا 👋 أرغب في حجز: علاج تجديد نضارة البشرة.">
+            <span class="btn-stack"><span class="en">Book This</span><span class="ar">احجز هذه الخدمة</span></span>
+          </a>
+        </article>
+
+      </div>
+
+      <div class="price-note">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v5M12 16h.01"/></svg>
+        <div>
+          <div class="en">Pricing is confirmed on WhatsApp based on session length and location — message us for today's rates.</div>
+          <div class="ar">يتم تأكيد الأسعار عبر واتساب حسب مدة الجلسة والموقع — راسلونا لمعرفة الأسعار الحالية.</div>
+        </div>
+      </div>
+
+      <div style="margin-top:44px; display:flex; justify-content:center;">
+        <a class="btn btn-primary wa-link" data-msg="Hello Sakina Spa 👋 I'd like to know more about your services. / مرحبًا سكينة سبا 👋 أرغب بمعرفة المزيد عن خدماتكم.">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.74.46 3.44 1.32 4.94L2.05 22l5.27-1.38a9.9 9.9 0 0 0 4.72 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.1h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.26-8.24 8.26zm4.52-6.17c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.48-.01-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.53.12.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+          <span class="btn-stack"><span class="en">Ask a Question on WhatsApp</span><span class="ar">اطرح سؤالك عبر واتساب</span></span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+</div>
+
+<!-- ============ PRIVACY PAGE ============ -->
+<div class="page" data-page="privacy">
+  <div class="page-header">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="#home" data-route="home">Home / الرئيسية</a><span>/</span><span>Privacy Policy / سياسة الخصوصية</span></div>
+      <h1 style="font-size:clamp(28px,3.6vw,40px);">Privacy Policy<span class="ar" style="display:block;margin-top:10px;font-size:clamp(20px,2.4vw,26px);color:var(--sage);font-weight:400;">سياسة الخصوصية</span></h1>
+    </div>
+  </div>
+  <section class="block">
+    <div class="wrap legal-body">
+      <p class="updated">Last updated: 2026 &nbsp;·&nbsp; <span class="ar" style="display:inline">آخر تحديث: 2026</span></p>
+
+      <h2>1. Overview<span class="ar">نظرة عامة</span></h2>
+      <p>Sakina Spa ("we", "us") provides massage and body care services in Riyadh, in-studio and at client homes. This policy explains what information we collect when you contact us and how we use it.<span class="ar">تقدّم سكينة سبا ("نحن") خدمات التدليك والعناية بالجسم في الرياض، داخل الاستوديو وفي منازل العملاء. توضح هذه السياسة المعلومات التي نجمعها عند تواصلكم معنا وكيفية استخدامها.</span></p>
+
+      <h2>2. Information We Collect<span class="ar">المعلومات التي نجمعها</span></h2>
+      <p>Because bookings are handled through WhatsApp, the information we receive is limited to what you choose to share in that conversation.<span class="ar">نظرًا لأن الحجوزات تتم عبر واتساب، فإن المعلومات التي نتلقاها تقتصر على ما تختارون مشاركته خلال المحادثة.</span></p>
+      <ul>
+        <li><span class="en">Your name and phone number, as shown on WhatsApp.</span><span class="ar">اسمكم ورقم هاتفكم كما يظهران في واتساب.</span></li>
+        <li><span class="en">Appointment details you provide — preferred service, date, time, and location for home visits.</span><span class="ar">تفاصيل الموعد التي تقدّمونها — الخدمة المفضّلة، التاريخ، الوقت، والموقع في حال الزيارة المنزلية.</span></li>
+        <li><span class="en">Any health or comfort notes you choose to share so we can tailor your session safely.</span><span class="ar">أي ملاحظات صحية أو متعلقة بالراحة تشاركونها معنا لتخصيص جلستكم بأمان.</span></li>
+      </ul>
+
+      <h2>3. How We Use Your Information<span class="ar">كيفية استخدام معلوماتكم</span></h2>
+      <p>We use the information you share only to schedule, prepare for, and follow up on your session. We do not sell, rent, or share your information with third parties for marketing purposes.<span class="ar">نستخدم المعلومات التي تشاركونها فقط لجدولة جلستكم والتحضير لها ومتابعتها. لا نقوم ببيع أو تأجير أو مشاركة معلوماتكم مع أي طرف ثالث لأغراض تسويقية.</span></p>
+
+      <h2>4. Website &amp; Cookies<span class="ar">الموقع الإلكتروني وملفات تعريف الارتباط</span></h2>
+      <p>This website does not use tracking cookies or advertising pixels. It does not collect personal data through forms — all contact happens directly on WhatsApp, outside of this website.<span class="ar">لا يستخدم هذا الموقع ملفات تعريف ارتباط للتتبع أو بيكسلات إعلانية. كما لا يجمع بيانات شخصية عبر نماذج، إذ يتم التواصل مباشرة عبر واتساب خارج هذا الموقع.</span></p>
+
+      <h2>5. Data Retention<span class="ar">الاحتفاظ بالبيانات</span></h2>
+      <p>Appointment information is kept only as long as needed to provide our services and is periodically removed from our records.<span class="ar">يتم الاحتفاظ بمعلومات المواعيد فقط للمدة اللازمة لتقديم خدماتنا، ويتم حذفها بشكل دوري من سجلاتنا.</span></p>
+
+      <h2>6. Your Rights<span class="ar">حقوقكم</span></h2>
+      <p>You may ask us, at any time via WhatsApp, to tell you what information we hold about you or to delete it.<span class="ar">يمكنكم أن تطلبوا منا في أي وقت عبر واتساب معرفة المعلومات التي نحتفظ بها عنكم أو حذفها.</span></p>
+
+      <h2>7. Contact<span class="ar">التواصل</span></h2>
+      <p>For any privacy question, message us on WhatsApp using the button on this website.<span class="ar">لأي استفسار متعلق بالخصوصية، راسلونا عبر واتساب باستخدام الزر الموجود في هذا الموقع.</span></p>
+    </div>
+  </section>
+</div>
+
+<!-- ============ TERMS PAGE ============ -->
+<div class="page" data-page="terms">
+  <div class="page-header">
+    <div class="wrap">
+      <div class="breadcrumb"><a href="#home" data-route="home">Home / الرئيسية</a><span>/</span><span>Terms &amp; Conditions / الشروط والأحكام</span></div>
+      <h1 style="font-size:clamp(28px,3.6vw,40px);">Terms &amp; Conditions<span class="ar" style="display:block;margin-top:10px;font-size:clamp(20px,2.4vw,26px);color:var(--sage);font-weight:400;">الشروط والأحكام</span></h1>
+    </div>
+  </div>
+  <section class="block">
+    <div class="wrap legal-body">
+      <p class="updated">Last updated: 2026 &nbsp;·&nbsp; <span class="ar" style="display:inline">آخر تحديث: 2026</span></p>
+
+      <h2>1. Our Services<span class="ar">خدماتنا</span></h2>
+      <p>Sakina Spa provides professional massage and body care services in Riyadh, available in-studio or as a home visit. By booking a session, you agree to the terms below.<span class="ar">تقدّم سكينة سبا خدمات تدليك وعناية بالجسم احترافية في الرياض، متاحة داخل الاستوديو أو كزيارة منزلية. بحجزكم لجلسة، فإنكم توافقون على الشروط أدناه.</span></p>
+
+      <h2>2. Booking &amp; Confirmation<span class="ar">الحجز والتأكيد</span></h2>
+      <p>All bookings are made and confirmed through WhatsApp. A session is only confirmed once you receive a confirmation message from us with the date, time, and service.<span class="ar">تتم جميع الحجوزات وتأكيدها عبر واتساب. لا تُعتبر الجلسة مؤكدة إلا بعد استلامكم رسالة تأكيد منا تتضمن التاريخ والوقت والخدمة.</span></p>
+
+      <h2>3. Cancellations &amp; Rescheduling<span class="ar">الإلغاء وإعادة الجدولة</span></h2>
+      <p>We ask for at least 3 hours' notice to cancel or reschedule a session. Repeated late cancellations may affect future bookings.<span class="ar">نطلب إشعارًا بمدة لا تقل عن 3 ساعات لإلغاء الجلسة أو إعادة جدولتها. قد يؤثر الإلغاء المتكرر في وقت متأخر على إمكانية الحجز مستقبلًا.</span></p>
+
+      <h2>4. Home Visits<span class="ar">الزيارات المنزلية</span></h2>
+      <p>For home visits, you agree to provide a safe, private, and appropriate space for the session and an accurate location. Our therapists may decline to proceed if the environment is judged unsafe or unsuitable.<span class="ar">في حال الزيارة المنزلية، توافقون على توفير مساحة آمنة وخاصة ومناسبة للجلسة، وموقع دقيق. يحق لمعالجينا الامتناع عن إتمام الجلسة إذا وُجدت البيئة غير آمنة أو غير مناسبة.</span></p>
+
+      <h2>5. Health &amp; Safety<span class="ar">الصحة والسلامة</span></h2>
+      <p>Please tell us about any medical conditions, injuries, allergies, or pregnancy before your session so we can adapt the treatment safely. Our services are not a substitute for medical care — please consult a doctor for any medical condition.<span class="ar">يرجى إخبارنا بأي حالة طبية، إصابة، حساسية، أو حمل قبل الجلسة حتى نتمكن من تكييف العلاج بأمان. خدماتنا ليست بديلاً عن الرعاية الطبية — يُرجى استشارة الطبيب في حال وجود أي حالة صحية.</span></p>
+
+      <h2>6. Code of Conduct<span class="ar">قواعد السلوك</span></h2>
+      <p>Sakina Spa maintains a professional, respectful environment at all times. We reserve the right to end a session immediately, without refund, in response to any inappropriate behavior or request.<span class="ar">تحافظ سكينة سبا على بيئة احترافية ومحترمة في جميع الأوقات. نحتفظ بالحق في إنهاء الجلسة فورًا، دون استرداد، في حال وجود أي سلوك أو طلب غير لائق.</span></p>
+
+      <h2>7. Eligibility<span class="ar">الأهلية</span></h2>
+      <p>Our services are intended for clients aged 18 and above.<span class="ar">خدماتنا مخصصة للعملاء البالغين 18 عامًا فأكثر.</span></p>
+
+      <h2>8. Payment<span class="ar">الدفع</span></h2>
+      <p>Pricing is confirmed on WhatsApp before your session, based on the service and location. Payment is due at the time of service unless otherwise agreed.<span class="ar">يتم تأكيد السعر عبر واتساب قبل الجلسة، بحسب الخدمة والموقع. يُستحق الدفع وقت تقديم الخدمة ما لم يُتفق على خلاف ذلك.</span></p>
+
+      <h2>9. Changes to These Terms<span class="ar">تعديل هذه الشروط</span></h2>
+      <p>We may update these terms from time to time. Continued use of our services after an update means you accept the revised terms.<span class="ar">قد نقوم بتحديث هذه الشروط من وقت لآخر. استمراركم في استخدام خدماتنا بعد أي تحديث يعني موافقتكم على الشروط المعدَّلة.</span></p>
+
+      <h2>10. Contact<span class="ar">التواصل</span></h2>
+      <p>Questions about these terms can be sent to us directly on WhatsApp.<span class="ar">يمكن إرسال أي استفسار حول هذه الشروط مباشرة عبر واتساب.</span></p>
+    </div>
+  </section>
+</div>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <span class="brand-mark"><svg class="logo-icon"><use href="#logo-mark"/></svg></span>
+          <span class="brand-text"><span class="en">Sakina Spa</span><span class="ar">سكينة سبا</span></span>
+        </div>
+        <p>Professional massage and body care in Riyadh, booked simply through WhatsApp.<span class="ar">تدليك احترافي وعناية بالجسم في الرياض، بحجز بسيط عبر واتساب.</span></p>
+      </div>
+      <div class="footer-col">
+        <h4><span class="en">Explore</span><span class="ar">الأقسام</span></h4>
+        <ul>
+          <li><a href="#home" data-route="home"><span class="en">Home</span><span class="ar">الرئيسية</span></a></li>
+          <li><a href="#services" data-route="services"><span class="en">Services</span><span class="ar">الخدمات</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4><span class="en">Company</span><span class="ar">الشركة</span></h4>
+        <ul>
+          <li><a href="#privacy" data-route="privacy"><span class="en">Privacy Policy</span><span class="ar">سياسة الخصوصية</span></a></li>
+          <li><a href="#terms" data-route="terms"><span class="en">Terms &amp; Conditions</span><span class="ar">الشروط والأحكام</span></a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4><span class="en">Contact</span><span class="ar">تواصل معنا</span></h4>
+        <ul>
+          <li><a class="wa-link" data-msg="Hello Sakina Spa 👋 I have a question. / مرحبًا سكينة سبا 👋 لدي سؤال."><span class="en">WhatsApp Us</span><span class="ar">راسلونا عبر واتساب</span></a></li>
+          <li class="line"><span class="en">Riyadh, Saudi Arabia</span><span class="ar">الرياض، المملكة العربية السعودية</span></li>
+          <li class="line"><span class="en">Daily, 10 AM – 11 PM</span><span class="ar">يوميًا، 10 صباحًا – 11 مساءً</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span><span class="en">© 2026 Sakina Spa. All rights reserved.</span></span>
+      <span class="ar">© 2026 سكينة سبا. جميع الحقوق محفوظة.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp button -->
+<a class="wa-float wa-link" data-msg="Hello Sakina Spa 👋 I'd like to book a session. / مرحبًا سكينة سبا 👋 أرغب في حجز جلسة." aria-label="Chat on WhatsApp / تواصل عبر واتساب">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.74.46 3.44 1.32 4.94L2.05 22l5.27-1.38a9.9 9.9 0 0 0 4.72 1.2h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm0 18.1h-.01a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.13.82.84-3.05-.2-.31a8.19 8.19 0 0 1-1.26-4.4c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.83 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.55-3.7 8.26-8.24 8.26zm4.52-6.17c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-2-1.23-.74-.66-1.24-1.47-1.39-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.12-.14.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.42-.14-.01-.31-.01-.48-.01-.17 0-.43.06-.66.31-.23.25-.86.84-.86 2.05 0 1.2.88 2.37 1 2.53.12.17 1.73 2.64 4.19 3.7.59.25 1.04.4 1.4.52.59.19 1.12.16 1.54.1.47-.07 1.47-.6 1.68-1.18.21-.58.21-1.08.14-1.18-.06-.11-.23-.17-.48-.29z"/></svg>
+</a>
+
+<script>
+  // ===== CONFIG =====
+  // TODO: Replace with your real WhatsApp number in international format, digits only (no + or spaces).
+  var WHATSAPP_NUMBER = "966501234567";
+
+  // ===== WhatsApp link builder =====
+  function wireWhatsAppLinks(){
+    document.querySelectorAll(".wa-link").forEach(function(el){
+      var msg = el.getAttribute("data-msg") || "Hello Sakina Spa 👋";
+      el.setAttribute("href", "https://wa.me/" + WHATSAPP_NUMBER + "?text=" + encodeURIComponent(msg));
+      el.setAttribute("target", "_blank");
+      el.setAttribute("rel", "noopener noreferrer");
+    });
+  }
+
+  // ===== Page router =====
+  var pages = document.querySelectorAll(".page");
+  var header = document.getElementById("site-header");
+  var navToggle = document.getElementById("navToggle");
+
+  function showPage(id, scrollTargetId){
+    var found = false;
+    pages.forEach(function(p){
+      if(p.getAttribute("data-page") === id){ p.classList.add("active"); found = true; }
+      else{ p.classList.remove("active"); }
+    });
+    if(!found){ pages[0].classList.add("active"); id = "home"; }
+
+    document.querySelectorAll("[data-route]").forEach(function(link){
+      link.classList.toggle("active", link.getAttribute("data-route") === id);
+    });
+
+    closeMobilePanel();
+
+    if(scrollTargetId){
+      requestAnimationFrame(function(){
+        var target = document.getElementById(scrollTargetId);
+        if(target){ target.scrollIntoView({behavior:"smooth", block:"start"}); }
+      });
+    } else {
+      window.scrollTo({top:0, behavior:"auto"});
+    }
+  }
+
+  function routeFromHash(){
+    var hash = (location.hash || "#home").replace("#","");
+    var validPages = ["home","services","privacy","terms"];
+    if(validPages.indexOf(hash) === -1){ hash = "home"; }
+    showPage(hash);
+  }
+
+  document.querySelectorAll("[data-route]").forEach(function(link){
+    link.addEventListener("click", function(e){
+      e.preventDefault();
+      var route = link.getAttribute("data-route");
+      var scrollTarget = link.getAttribute("data-scroll");
+      history.pushState(null, "", "#" + route);
+      showPage(route, scrollTarget);
+    });
+  });
+
+  window.addEventListener("popstate", routeFromHash);
+
+  // ===== Mobile menu =====
+  function closeMobilePanel(){
+    header.classList.remove("nav-open");
+    navToggle.setAttribute("aria-expanded","false");
+  }
+  navToggle.addEventListener("click", function(){
+    var open = header.classList.toggle("nav-open");
+    navToggle.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+
+  // ===== Init =====
+  wireWhatsAppLinks();
+  routeFromHash();
+</script>
+
+</body>
+</html>
